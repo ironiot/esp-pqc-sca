@@ -1,0 +1,1211 @@
+[
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 8,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 8,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 4,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4ecce06 (Jul 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@b628ba7 (Dec 2023)",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_gen_matrix": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@4768bd3 (Feb 2025)",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kyber-ref@3edd5af (Aug 2026)",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 8,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 8,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 4,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "kybesp32@e638fd9",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_kyber768_ref_poly_compress": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_poly_tomsg": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_kyber768_ref_polyvec_compress": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_gen_matrix": {
+    "div": 14,
+    "helpers": []
+   },
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_gen_matrix": {
+    "div": 12,
+    "helpers": []
+   },
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "mlkem-native@4455f8d",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "PQCP_MLKEM_NATIVE_MLKEM768_gen_matrix": {
+    "div": 5,
+    "helpers": []
+   },
+   "PQCP_MLKEM_NATIVE_MLKEM768_shake256x4": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "gcc-13.2",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "gcc-13.2",
+  "opt": "-Og",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "gcc-13.2",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "gcc-13.2",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "gcc-13.2",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "gcc-13.2",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 2,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 2,
+    "helpers": []
+   }
+  }
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "clang-18.1",
+  "opt": "-O0",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "clang-18.1",
+  "opt": "-O1",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "clang-18.1",
+  "opt": "-O2",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "clang-18.1",
+  "opt": "-O3",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "clang-18.1",
+  "opt": "-Os",
+  "ok": true,
+  "div_functions": {}
+ },
+ {
+  "impl": "dilithium-ref@d35ba3f",
+  "compiler": "clang-18.1",
+  "opt": "-Oz",
+  "ok": true,
+  "div_functions": {
+   "pqcrystals_dilithium3_ref_poly_uniform": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake128": {
+    "div": 1,
+    "helpers": []
+   },
+   "pqcrystals_dilithium_fips202_ref_shake256": {
+    "div": 1,
+    "helpers": []
+   }
+  }
+ }
+]

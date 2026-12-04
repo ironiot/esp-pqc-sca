@@ -1,0 +1,942 @@
+% ---------------------------------------------------------------------------
+%  references.bib -- ESP32 PQC side-channel paper
+%  All entries were checked against the publisher, IACR, NIST, Espressif or
+%  repository record cited in the url/doi field (December 2026).
+% ---------------------------------------------------------------------------
+
+% ======================= Standards, policy, programme ======================
+@techreport{fips203,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {Module-Lattice-Based Key-Encapsulation Mechanism Standard},
+  institution = {U.S. Department of Commerce},
+  type        = {Federal Information Processing Standards Publication},
+  number      = {FIPS 203},
+  year        = {2024},
+  month       = aug,
+  doi         = {10.6028/NIST.FIPS.203}
+}
+@techreport{fips204,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {Module-Lattice-Based Digital Signature Standard},
+  institution = {U.S. Department of Commerce},
+  type        = {Federal Information Processing Standards Publication},
+  number      = {FIPS 204},
+  year        = {2024},
+  month       = aug,
+  doi         = {10.6028/NIST.FIPS.204}
+}
+@techreport{fips205,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {Stateless Hash-Based Digital Signature Standard},
+  institution = {U.S. Department of Commerce},
+  type        = {Federal Information Processing Standards Publication},
+  number      = {FIPS 205},
+  year        = {2024},
+  month       = aug,
+  doi         = {10.6028/NIST.FIPS.205}
+}
+@techreport{nistir8545,
+  author      = {Alagic, Gorjan and others},
+  title       = {Status Report on the Fourth Round of the {NIST} Post-Quantum Cryptography Standardization Process},
+  institution = {National Institute of Standards and Technology},
+  type        = {NIST Interagency Report},
+  number      = {8545},
+  year        = {2025},
+  month       = mar,
+  doi         = {10.6028/NIST.IR.8545}
+}
+@techreport{nistir8547,
+  author      = {Moody, Dustin and Perlner, Ray and Regenscheid, Andrew and Robinson, Angela and Cooper, David},
+  title       = {Transition to Post-Quantum Cryptography Standards},
+  institution = {National Institute of Standards and Technology},
+  type        = {NIST Internal Report},
+  number      = {8547 (final)},
+  year        = {2026},
+  month       = oct,
+  note        = {Published Oct. 27, 2026; supersedes the Nov. 2024 initial public draft},
+  doi         = {10.6028/NIST.IR.8547}
+}
+@misc{nistpqcpage,
+  author       = {{National Institute of Standards and Technology}},
+  title        = {Post-Quantum Cryptography Standardization},
+  howpublished = {Computer Security Resource Center},
+  url          = {https://csrc.nist.gov/pqc-standardization},
+  note         = {Page updated Oct. 27, 2026; accessed Dec. 3, 2026}
+}
+@misc{robinson2025fips207,
+  author       = {Robinson, Angela},
+  title        = {{FIPS} 207: {HQC-KEM}},
+  howpublished = {Presentation, Sixth {NIST} {PQC} Standardization Conference, Gaithersburg, MD},
+  year         = {2025},
+  month        = sep,
+  url          = {https://csrc.nist.gov/Presentations/2025/fips-207-hqc-kem}
+}
+@misc{perlner2025fips206,
+  author       = {Perlner, Ray},
+  title        = {{FIPS} 206: {FN-DSA} ({Falcon})},
+  howpublished = {Presentation, Sixth {NIST} {PQC} Standardization Conference, Gaithersburg, MD},
+  year         = {2025},
+  month        = sep,
+  url          = {https://csrc.nist.gov/Presentations/2025/fips-206-fn-dsa-falcon}
+}
+@article{shor1997,
+  author  = {Shor, Peter W.},
+  title   = {Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer},
+  journal = {SIAM Journal on Computing},
+  volume  = {26},
+  number  = {5},
+  pages   = {1484--1509},
+  year    = {1997},
+  doi     = {10.1137/S0097539795293172}
+}
+@misc{mosca2018,
+  author       = {Mosca, Michele},
+  title        = {Cybersecurity in an Era with Quantum Computers: Will We Be Ready?},
+  howpublished = {Cryptology ePrint Archive, Paper 2015/1075; also in IEEE Security \& Privacy, vol.~16, no.~5, 2018},
+  year         = {2015},
+  url          = {https://eprint.iacr.org/2015/1075}
+}
+
+% ======================= Scheme designs =====================================
+@inproceedings{bos2018kyber,
+  author    = {Bos, Joppe and Ducas, L{\'e}o and Kiltz, Eike and Lepoint, Tancr{\`e}de and Lyubashevsky, Vadim and Schanck, John M. and Schwabe, Peter and Seiler, Gregor and Stehl{\'e}, Damien},
+  title     = {{CRYSTALS} -- {Kyber}: A {CCA}-Secure Module-Lattice-Based {KEM}},
+  booktitle = {Proc. IEEE European Symposium on Security and Privacy (EuroS\&P)},
+  pages     = {353--367},
+  year      = {2018},
+  doi       = {10.1109/EuroSP.2018.00032}
+}
+@article{ducas2018dilithium,
+  author  = {Ducas, L{\'e}o and Kiltz, Eike and Lepoint, Tancr{\`e}de and Lyubashevsky, Vadim and Schwabe, Peter and Seiler, Gregor and Stehl{\'e}, Damien},
+  title   = {{CRYSTALS-Dilithium}: A Lattice-Based Digital Signature Scheme},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2018},
+  number  = {1},
+  pages   = {238--268},
+  year    = {2018},
+  doi     = {10.13154/tches.v2018.i1.238-268}
+}
+@inproceedings{bernstein2019sphincs,
+  author    = {Bernstein, Daniel J. and H{\"u}lsing, Andreas and K{\"o}lbl, Stefan and Niederhagen, Ruben and Rijneveld, Joost and Schwabe, Peter},
+  title     = {The {SPHINCS+} Signature Framework},
+  booktitle = {Proc. ACM SIGSAC Conference on Computer and Communications Security (CCS)},
+  pages     = {2129--2146},
+  year      = {2019},
+  doi       = {10.1145/3319535.3363229}
+}
+@article{fujisaki2013,
+  author  = {Fujisaki, Eiichiro and Okamoto, Tatsuaki},
+  title   = {Secure Integration of Asymmetric and Symmetric Encryption Schemes},
+  journal = {Journal of Cryptology},
+  volume  = {26},
+  number  = {1},
+  pages   = {80--101},
+  year    = {2013},
+  doi     = {10.1007/s00145-011-9114-1}
+}
+@inproceedings{hofheinz2017,
+  author    = {Hofheinz, Dennis and H{\"o}velmanns, Kathrin and Kiltz, Eike},
+  title     = {A Modular Analysis of the {Fujisaki-Okamoto} Transformation},
+  booktitle = {Theory of Cryptography (TCC 2017)},
+  series    = {LNCS},
+  volume    = {10677},
+  pages     = {341--371},
+  publisher = {Springer},
+  year      = {2017},
+  doi       = {10.1007/978-3-319-70500-2_12}
+}
+
+% ======================= Classical side-channel foundations ================
+@inproceedings{kocher1996,
+  author    = {Kocher, Paul C.},
+  title     = {Timing Attacks on Implementations of {Diffie-Hellman}, {RSA}, {DSS}, and Other Systems},
+  booktitle = {Advances in Cryptology -- CRYPTO '96},
+  series    = {LNCS},
+  volume    = {1109},
+  pages     = {104--113},
+  publisher = {Springer},
+  year      = {1996},
+  doi       = {10.1007/3-540-68697-5_9}
+}
+@inproceedings{kocher1999,
+  author    = {Kocher, Paul and Jaffe, Joshua and Jun, Benjamin},
+  title     = {Differential Power Analysis},
+  booktitle = {Advances in Cryptology -- CRYPTO '99},
+  series    = {LNCS},
+  volume    = {1666},
+  pages     = {388--397},
+  publisher = {Springer},
+  year      = {1999},
+  doi       = {10.1007/3-540-48405-1_25}
+}
+@inproceedings{brier2004,
+  author    = {Brier, Eric and Clavier, Christophe and Olivier, Francis},
+  title     = {Correlation Power Analysis with a Leakage Model},
+  booktitle = {Cryptographic Hardware and Embedded Systems -- CHES 2004},
+  series    = {LNCS},
+  volume    = {3156},
+  pages     = {16--29},
+  publisher = {Springer},
+  year      = {2004},
+  doi       = {10.1007/978-3-540-28632-5_2}
+}
+@inproceedings{chari2002,
+  author    = {Chari, Suresh and Rao, Josyula R. and Rohatgi, Pankaj},
+  title     = {Template Attacks},
+  booktitle = {Cryptographic Hardware and Embedded Systems -- CHES 2002},
+  series    = {LNCS},
+  volume    = {2523},
+  pages     = {13--28},
+  publisher = {Springer},
+  year      = {2003},
+  doi       = {10.1007/3-540-36400-5_3}
+}
+@inproceedings{gandolfi2001,
+  author    = {Gandolfi, Karine and Mourtel, Christophe and Olivier, Francis},
+  title     = {Electromagnetic Analysis: Concrete Results},
+  booktitle = {Cryptographic Hardware and Embedded Systems -- CHES 2001},
+  series    = {LNCS},
+  volume    = {2162},
+  pages     = {251--261},
+  publisher = {Springer},
+  year      = {2001},
+  doi       = {10.1007/3-540-44709-1_21}
+}
+@book{mangard2007,
+  author    = {Mangard, Stefan and Oswald, Elisabeth and Popp, Thomas},
+  title     = {Power Analysis Attacks: Revealing the Secrets of Smart Cards},
+  publisher = {Springer},
+  year      = {2007},
+  doi       = {10.1007/978-0-387-38162-6}
+}
+@inproceedings{chari1999,
+  author    = {Chari, Suresh and Jutla, Charanjit S. and Rao, Josyula R. and Rohatgi, Pankaj},
+  title     = {Towards Sound Approaches to Counteract Power-Analysis Attacks},
+  booktitle = {Advances in Cryptology -- CRYPTO '99},
+  series    = {LNCS},
+  volume    = {1666},
+  pages     = {398--412},
+  publisher = {Springer},
+  year      = {1999},
+  doi       = {10.1007/3-540-48405-1_26}
+}
+@inproceedings{ishai2003,
+  author    = {Ishai, Yuval and Sahai, Amit and Wagner, David},
+  title     = {Private Circuits: Securing Hardware against Probing Attacks},
+  booktitle = {Advances in Cryptology -- CRYPTO 2003},
+  series    = {LNCS},
+  volume    = {2729},
+  pages     = {463--481},
+  publisher = {Springer},
+  year      = {2003},
+  doi       = {10.1007/978-3-540-45146-4_27}
+}
+@inproceedings{goodwill2011,
+  author    = {Goodwill, Gilbert and Jun, Benjamin and Jaffe, Josh and Rohatgi, Pankaj},
+  title     = {A Testing Methodology for Side-Channel Resistance Validation},
+  booktitle = {NIST Non-Invasive Attack Testing Workshop},
+  year      = {2011}
+}
+@inproceedings{schneider2015,
+  author    = {Schneider, Tobias and Moradi, Amir},
+  title     = {Leakage Assessment Methodology: A Clear Roadmap for Side-Channel Evaluations},
+  booktitle = {Cryptographic Hardware and Embedded Systems -- CHES 2015},
+  series    = {LNCS},
+  volume    = {9293},
+  pages     = {495--513},
+  publisher = {Springer},
+  year      = {2015},
+  doi       = {10.1007/978-3-662-48324-4_25}
+}
+@article{benadjila2020,
+  author  = {Benadjila, Ryad and Prouff, Emmanuel and Strullu, R{\'e}mi and Cagli, Eleonora and Dumas, C{\'e}cile},
+  title   = {Deep Learning for Side-Channel Analysis and Introduction to {ASCAD} Database},
+  journal = {Journal of Cryptographic Engineering},
+  volume  = {10},
+  number  = {2},
+  pages   = {163--188},
+  year    = {2020},
+  doi     = {10.1007/s13389-019-00220-8}
+}
+@inproceedings{reparaz2017dudect,
+  author    = {Reparaz, Oscar and Balasch, Josep and Verbauwhede, Ingrid},
+  title     = {Dude, is My Code Constant Time?},
+  booktitle = {Proc. Design, Automation \& Test in Europe (DATE)},
+  pages     = {1697--1702},
+  year      = {2017}
+}
+@inproceedings{oflynn2014,
+  author    = {O'Flynn, Colin and Chen, Zhizhang},
+  title     = {{ChipWhisperer}: An Open-Source Platform for Hardware Embedded Security Research},
+  booktitle = {Constructive Side-Channel Analysis and Secure Design (COSADE 2014)},
+  series    = {LNCS},
+  volume    = {8622},
+  pages     = {243--260},
+  publisher = {Springer},
+  year      = {2014},
+  doi       = {10.1007/978-3-319-10175-0_17}
+}
+@article{marshall2022miracle,
+  author  = {Marshall, Ben and Page, Dan and Webb, James},
+  title   = {{MIRACLE}: {MIcRo-ArChitectural} Leakage Evaluation},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2022},
+  number  = {1},
+  pages   = {175--220},
+  year    = {2022},
+  doi     = {10.46586/tches.v2022.i1.175-220}
+}
+@inproceedings{mccann2017elmo,
+  author    = {McCann, David and Oswald, Elisabeth and Whitnall, Carolyn},
+  title     = {Towards Practical Tools for Side Channel Aware Software Engineering: `Grey Box' Modelling for Instruction Leakages},
+  booktitle = {Proc. 26th USENIX Security Symposium},
+  pages     = {199--216},
+  year      = {2017}
+}
+
+% ======================= PQC side-channel and fault literature ==============
+@article{ravi2024survey,
+  author  = {Ravi, Prasanna and Chattopadhyay, Anupam and D'Anvers, Jan Pieter and Baksi, Anubhab},
+  title   = {Side-Channel and Fault-Injection Attacks over Lattice-Based Post-Quantum Schemes ({Kyber}, {Dilithium}): Survey and New Results},
+  journal = {ACM Transactions on Embedded Computing Systems},
+  volume  = {23},
+  number  = {2},
+  pages   = {35:1--35:54},
+  year    = {2024},
+  doi     = {10.1145/3603170}
+}
+@inproceedings{primas2017,
+  author    = {Primas, Robert and Pessl, Peter and Mangard, Stefan},
+  title     = {Single-Trace Side-Channel Attacks on Masked Lattice-Based Encryption},
+  booktitle = {Cryptographic Hardware and Embedded Systems -- CHES 2017},
+  series    = {LNCS},
+  volume    = {10529},
+  pages     = {513--533},
+  publisher = {Springer},
+  year      = {2017},
+  doi       = {10.1007/978-3-319-66787-4_25}
+}
+@inproceedings{pessl2019,
+  author    = {Pessl, Peter and Primas, Robert},
+  title     = {More Practical Single-Trace Attacks on the Number Theoretic Transform},
+  booktitle = {Progress in Cryptology -- LATINCRYPT 2019},
+  series    = {LNCS},
+  volume    = {11774},
+  pages     = {130--149},
+  publisher = {Springer},
+  year      = {2019},
+  doi       = {10.1007/978-3-030-30530-7_7}
+}
+@article{kannwischer2020keccak,
+  author  = {Kannwischer, Matthias J. and Pessl, Peter and Primas, Robert},
+  title   = {Single-Trace Attacks on {Keccak}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2020},
+  number  = {3},
+  pages   = {243--268},
+  year    = {2020},
+  doi     = {10.13154/tches.v2020.i3.243-268}
+}
+@article{ravi2020generic,
+  author  = {Ravi, Prasanna and Sinha Roy, Sujoy and Chattopadhyay, Anupam and Bhasin, Shivam},
+  title   = {Generic Side-channel attacks on {CCA}-secure lattice-based {PKE} and {KEMs}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2020},
+  number  = {3},
+  pages   = {307--335},
+  year    = {2020},
+  doi     = {10.13154/tches.v2020.i3.307-335}
+}
+@article{ueno2022curse,
+  author  = {Ueno, Rei and Xagawa, Keita and Tanaka, Yutaro and Ito, Akira and Takahashi, Junko and Homma, Naofumi},
+  title   = {Curse of Re-encryption: A Generic Power/{EM} Analysis on Post-Quantum {KEMs}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2022},
+  number  = {1},
+  pages   = {296--322},
+  year    = {2022},
+  doi     = {10.46586/tches.v2022.i1.296-322}
+}
+@article{hamburg2021ktrace,
+  author  = {Hamburg, Mike and Hermelink, Julius and Primas, Robert and Samardjiska, Simona and Schamberger, Thomas and Streit, Silvan and Strieder, Emanuele and van Vredendaal, Christine},
+  title   = {Chosen Ciphertext k-Trace Attacks on Masked {CCA2} Secure {Kyber}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2021},
+  number  = {4},
+  pages   = {88--113},
+  year    = {2021},
+  doi     = {10.46586/tches.v2021.i4.88-113}
+}
+@article{bos2021masking,
+  author  = {Bos, Joppe W. and Gourjon, Marc and Renes, Joost and Schneider, Tobias and van Vredendaal, Christine},
+  title   = {Masking {Kyber}: First- and Higher-Order Implementations},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2021},
+  number  = {4},
+  pages   = {173--214},
+  year    = {2021},
+  doi     = {10.46586/tches.v2021.i4.173-214}
+}
+@article{bhasin2021comparison,
+  author  = {Bhasin, Shivam and D'Anvers, Jan-Pieter and Heinz, Daniel and P{\"o}ppelmann, Thomas and Van Beirendonck, Michiel},
+  title   = {Attacking and Defending Masked Polynomial Comparison for Lattice-Based Cryptography},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2021},
+  number  = {3},
+  pages   = {334--359},
+  year    = {2021},
+  doi     = {10.46586/tches.v2021.i3.334-359}
+}
+@misc{heinz2022masked,
+  author       = {Heinz, Daniel and Kannwischer, Matthias J. and Land, Georg and P{\"o}ppelmann, Thomas and Schwabe, Peter and Sprenkels, Amber},
+  title        = {First-Order Masked {Kyber} on {ARM} {Cortex-M4}},
+  howpublished = {Cryptology ePrint Archive, Paper 2022/058},
+  year         = {2022},
+  url          = {https://eprint.iacr.org/2022/058}
+}
+@inproceedings{dubrova2023fifth,
+  author    = {Dubrova, Elena and Ngo, Kalle and G{\"a}rtner, Joel and Wang, Ruize},
+  title     = {Breaking a Fifth-Order Masked Implementation of {CRYSTALS-Kyber} by Copy-Paste},
+  booktitle = {Proc. 10th ACM Asia Public-Key Cryptography Workshop (APKC)},
+  pages     = {10--20},
+  year      = {2023},
+  doi       = {10.1145/3591866.3593072}
+}
+@misc{xu2020magnifying,
+  author       = {Xu, Zhuang and Pemberton, Owen and Sinha Roy, Sujoy and Oswald, David and Yao, Wang and Zheng, Zhiming},
+  title        = {Magnifying Side-Channel Leakage of Lattice-Based Cryptosystems with Chosen Ciphertexts: The Case Study of {Kyber}},
+  howpublished = {Cryptology ePrint Archive, Paper 2020/912},
+  year         = {2020},
+  url          = {https://eprint.iacr.org/2020/912}
+}
+@article{bernstein2025kyberslash,
+  author  = {Bernstein, Daniel J. and Bhargavan, Karthikeyan and Bhasin, Shivam and Chattopadhyay, Anupam and Chia, Tee Kiah and Kannwischer, Matthias J. and Kiefer, Franziskus and Paiva, Thales B. and Ravi, Prasanna and Tamvada, Goutam},
+  title   = {{KyberSlash}: Exploiting Secret-Dependent Division Timings in {Kyber} Implementations},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2025},
+  number  = {2},
+  pages   = {209--234},
+  year    = {2025},
+  doi     = {10.46586/tches.v2025.i2.209-234}
+}
+@misc{purnal2024clangover,
+  author       = {Purnal, Antoon},
+  title        = {Clangover: Compiler-Introduced Timing Leak in the {Kyber} Reference Implementation},
+  howpublished = {Proof of concept and vulnerability report (CVE-2024-37880)},
+  year         = {2024},
+  month        = jun,
+  url          = {https://github.com/antoonpurnal/clangover}
+}
+@misc{berzati2024spa,
+  author       = {Berzati, Alexandre and Calle Viera, Andersson and Chartouny, Maya and Vigilant, David},
+  title        = {Simple Power Analysis Assisted Chosen Cipher-Text Attack on {ML-KEM}},
+  howpublished = {Cryptology ePrint Archive, Paper 2024/2051},
+  year         = {2024},
+  url          = {https://eprint.iacr.org/2024/2051}
+}
+@misc{magazin2026dataset,
+  author       = {Magazin, Alain Alyosha and Abdellatif, Karim M.},
+  title        = {Open {EM} Side-Channel Dataset for {ML-KEM} ({Kyber}) Implementations},
+  howpublished = {Cryptology ePrint Archive, Paper 2026/1851},
+  year         = {2026},
+  url          = {https://eprint.iacr.org/2026/1851}
+}
+@misc{kuo2026cpa,
+  author       = {Kuo, Yen-Ting and Takayasu, Atsushi},
+  title        = {Improving Correlation Power Analysis on Masked {CRYSTALS-Kyber} with Lattice Attack},
+  howpublished = {Cryptology ePrint Archive, Paper 2026/820 (to appear at ACNS 2026)},
+  year         = {2026},
+  url          = {https://eprint.iacr.org/2026/820}
+}
+@inproceedings{ulitzsch2024dilithium,
+  author    = {Ulitzsch, Vincent Quentin and Marzougui, Soundes and Tibouchi, Mehdi and Seifert, Jean-Pierre},
+  title     = {Profiling Side-Channel Attacks on {Dilithium}: A Small Bit-Fiddling Leak Breaks It All},
+  booktitle = {Selected Areas in Cryptography (SAC 2022)},
+  series    = {LNCS},
+  publisher = {Springer},
+  year      = {2024},
+  doi       = {10.1007/978-3-031-58411-4_1}
+}
+@article{berzati2023dilithium,
+  author  = {Berzati, Alexandre and Calle Viera, Andersson and Chartouny, Maya and Madec, Steven and Vergnaud, Damien and Vigilant, David},
+  title   = {Exploiting Intermediate Value Leakage in {Dilithium}: A Template-Based Approach},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2023},
+  number  = {4},
+  pages   = {188--210},
+  year    = {2023},
+  doi     = {10.46586/tches.v2023.i4.188-210}
+}
+@article{azouaoui2023dilithium,
+  author  = {Azouaoui, Melissa and Bronchain, Olivier and Cassiers, Ga{\"e}tan and Hoffmann, Cl{\'e}ment and Kuzovkova, Yulia and Renes, Joost and Schneider, Tobias and Sch{\"o}nauer, Markus and Standaert, Fran{\c{c}}ois-Xavier and van Vredendaal, Christine},
+  title   = {Protecting {Dilithium} against Leakage: Revisited Sensitivity Analysis and Improved Implementations},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2023},
+  number  = {4},
+  pages   = {58--79},
+  year    = {2023},
+  doi     = {10.46586/tches.v2023.i4.58-79}
+}
+@misc{wang2023singletrace,
+  author       = {Wang, Ruize and Ngo, Kalle and G{\"a}rtner, Joel and Dubrova, Elena},
+  title        = {Single-Trace Side-Channel Attacks on {CRYSTALS-Dilithium}: Myth or Reality?},
+  howpublished = {Cryptology ePrint Archive, Paper 2023/1931},
+  year         = {2023},
+  url          = {https://eprint.iacr.org/2023/1931}
+}
+@inproceedings{karabulut2021falcon,
+  author    = {Karabulut, Emre and Aysu, Aydin},
+  title     = {{FALCON} Down: Breaking {FALCON} Post-Quantum Signature Scheme through Side-Channel Attacks},
+  booktitle = {Proc. 58th ACM/IEEE Design Automation Conference (DAC)},
+  pages     = {691--696},
+  year      = {2021},
+  doi       = {10.1109/DAC18074.2021.9586131}
+}
+@article{guerreau2022falcon,
+  author  = {Guerreau, Morgane and Martinelli, Ange and Ricosset, Thomas and Rossi, M{\'e}lissa},
+  title   = {The Hidden Parallelepiped Is Back Again: Power Analysis Attacks on {Falcon}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2022},
+  number  = {3},
+  pages   = {141--164},
+  year    = {2022},
+  doi     = {10.46586/tches.v2022.i3.141-164}
+}
+@inproceedings{zhang2023falcon,
+  author    = {Zhang, Shiduo and Lin, Xiuhan and Yu, Yang and Wang, Weijia},
+  title     = {Improved Power Analysis Attacks on {Falcon}},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 2023},
+  series    = {LNCS},
+  publisher = {Springer},
+  year      = {2023},
+  note      = {Also Cryptology ePrint Archive, Paper 2023/224}
+}
+@inproceedings{kannwischer2018sphincs,
+  author    = {Kannwischer, Matthias J. and Gen{\^e}t, Aymeric and Butin, Denis and Kr{\"a}mer, Juliane and Buchmann, Johannes},
+  title     = {Differential Power Analysis of {XMSS} and {SPHINCS}},
+  booktitle = {Constructive Side-Channel Analysis and Secure Design (COSADE 2018)},
+  series    = {LNCS},
+  volume    = {10815},
+  pages     = {168--188},
+  publisher = {Springer},
+  year      = {2018},
+  doi       = {10.1007/978-3-319-89641-0_10}
+}
+@inproceedings{castelnovi2018,
+  author    = {Castelnovi, Laurent and Martinelli, Ange and Prest, Thomas},
+  title     = {Grafting Trees: A Fault Attack Against the {SPHINCS} Framework},
+  booktitle = {Post-Quantum Cryptography (PQCrypto 2018)},
+  series    = {LNCS},
+  volume    = {10786},
+  pages     = {165--184},
+  publisher = {Springer},
+  year      = {2018},
+  doi       = {10.1007/978-3-319-79063-3_8}
+}
+@inproceedings{schamberger2020hqc,
+  author    = {Schamberger, Thomas and Renner, Julian and Sigl, Georg and Wachter-Zeh, Antonia},
+  title     = {A Power Side-Channel Attack on the {CCA2}-Secure {HQC} {KEM}},
+  booktitle = {Smart Card Research and Advanced Applications (CARDIS 2020)},
+  series    = {LNCS},
+  publisher = {Springer},
+  year      = {2021},
+  doi       = {10.1007/978-3-030-68487-7_8}
+}
+@article{guo2022hqc,
+  author  = {Guo, Qian and Hlauschek, Clemens and Johansson, Thomas and Lahr, Norman and Nilsson, Alexander and Schr{\"o}der, Robin Leander},
+  title   = {Don't Reject This: Key-Recovery Timing Attacks Due to Rejection-Sampling in {HQC} and {BIKE}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2022},
+  number  = {3},
+  pages   = {223--263},
+  year    = {2022},
+  doi     = {10.46586/tches.v2022.i3.223-263}
+}
+@article{pessl2021fault,
+  author  = {Pessl, Peter and Prokop, Lukas},
+  title   = {Fault Attacks on {CCA}-secure Lattice {KEMs}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2021},
+  number  = {2},
+  pages   = {37--60},
+  year    = {2021},
+  doi     = {10.46586/tches.v2021.i2.37-60}
+}
+@misc{hermelink2021fault,
+  author       = {Hermelink, Julius and Pessl, Peter and P{\"o}ppelmann, Thomas},
+  title        = {Fault-Enabled Chosen-Ciphertext Attacks on {Kyber}},
+  howpublished = {Progress in Cryptology -- INDOCRYPT 2021; Cryptology ePrint Archive, Paper 2021/1222},
+  year         = {2021},
+  url          = {https://eprint.iacr.org/2021/1222}
+}
+@article{delvaux2022roulette,
+  author  = {Delvaux, Jeroen},
+  title   = {Roulette: A Diverse Family of Feasible Fault Attacks on Masked {Kyber}},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2022},
+  number  = {4},
+  pages   = {637--660},
+  year    = {2022},
+  doi     = {10.46586/tches.v2022.i4.637-660}
+}
+@article{bruinderink2018dfa,
+  author  = {Bruinderink, Leon Groot and Pessl, Peter},
+  title   = {Differential Fault Attacks on Deterministic Lattice Signatures},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2018},
+  number  = {3},
+  pages   = {21--43},
+  year    = {2018},
+  doi     = {10.13154/tches.v2018.i3.21-43}
+}
+
+% ======================= Implementation platforms and libraries ============
+@misc{pqm4,
+  author       = {Kannwischer, Matthias J. and Rijneveld, Joost and Schwabe, Peter and Stoffelen, Ko},
+  title        = {pqm4: Testing and Benchmarking {NIST} {PQC} on {ARM} {Cortex-M4}},
+  howpublished = {Second PQC Standardization Conference; Cryptology ePrint Archive, Paper 2019/844},
+  year         = {2019},
+  url          = {https://eprint.iacr.org/2019/844}
+}
+@article{albrecht2019rsa,
+  author  = {Albrecht, Martin R. and Hanser, Christian and H{\"o}ller, Andrea and P{\"o}ppelmann, Thomas and Virdia, Fernando and Wallner, Andreas},
+  title   = {Implementing {RLWE}-based Schemes Using an {RSA} Co-Processor},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2019},
+  number  = {1},
+  pages   = {169--208},
+  year    = {2019},
+  doi     = {10.13154/tches.v2019.i1.169-208}
+}
+@inproceedings{wang2020saber,
+  author    = {Wang, Bin and Gu, Xiaozhuo and Yang, Yingshan},
+  title     = {{Saber} on {ESP32}},
+  booktitle = {Applied Cryptography and Network Security (ACNS 2020)},
+  series    = {LNCS},
+  volume    = {12146},
+  publisher = {Springer},
+  year      = {2020},
+  doi       = {10.1007/978-3-030-57808-4_21}
+}
+@misc{segatz2025kyber,
+  author       = {Segatz, Fabian and Al Hafiz, Muhammad Ihsan},
+  title        = {Efficient Implementation of {CRYSTALS-KYBER} Key Encapsulation Mechanism on {ESP32}},
+  howpublished = {arXiv:2503.10207 (report dated Dec. 2022)},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2503.10207}
+}
+@misc{kybesp32repo,
+  author       = {Segatz, Fabian and Al Hafiz, Muhammad Ihsan},
+  title        = {kybesp32: {Kyber} on {ESP32}},
+  howpublished = {GitHub repository, commit e638fd9},
+  year         = {2026},
+  url          = {https://github.com/fsegatz/kybesp32}
+}
+@misc{kyberrepo,
+  author       = {{CRYSTALS-Kyber team}},
+  title        = {Kyber Reference Implementation},
+  howpublished = {GitHub repository pq-crystals/kyber, commits 4ecce06, b628ba7, 4768bd3, 3edd5af},
+  year         = {2026},
+  url          = {https://github.com/pq-crystals/kyber}
+}
+@misc{dilithiumrepo,
+  author       = {{CRYSTALS-Dilithium team}},
+  title        = {Dilithium Reference Implementation},
+  howpublished = {GitHub repository pq-crystals/dilithium, commit d35ba3f},
+  year         = {2026},
+  url          = {https://github.com/pq-crystals/dilithium}
+}
+@misc{mlkemnative,
+  author       = {{PQ Code Package}},
+  title        = {mlkem-native: Secure, Fast, and Portable {C90} Implementation of {ML-KEM}},
+  howpublished = {GitHub repository, commit 4455f8d},
+  year         = {2026},
+  url          = {https://github.com/pq-code-package/mlkem-native}
+}
+@misc{unicorn2015,
+  author       = {Nguyen, Anh Quynh and Dang, Hoang Vu},
+  title        = {Unicorn: Next Generation {CPU} Emulator Framework},
+  howpublished = {Black Hat USA},
+  year         = {2015},
+  url          = {https://www.unicorn-engine.org}
+}
+
+% ======================= ESP32 platform and attacks ========================
+@misc{esp32ds,
+  author       = {{Espressif Systems}},
+  title        = {{ESP32} Series Datasheet},
+  howpublished = {Version 5.2},
+  year         = {2025},
+  url          = {https://documentation.espressif.com/esp32_datasheet_en.html}
+}
+@misc{esp32s3ds,
+  author       = {{Espressif Systems}},
+  title        = {{ESP32-S3} Series Datasheet},
+  howpublished = {Version 2.1},
+  year         = {2025},
+  url          = {https://documentation.espressif.com/esp32-s3_datasheet_en.html}
+}
+@misc{esp32c3ds,
+  author       = {{Espressif Systems}},
+  title        = {{ESP32-C3} Series Datasheet},
+  howpublished = {Version 2.4},
+  year         = {2025},
+  url          = {https://documentation.espressif.com/esp32-c3_datasheet_en.html}
+}
+@misc{esp32c6ds,
+  author       = {{Espressif Systems}},
+  title        = {{ESP32-C6} Series Datasheet},
+  howpublished = {Version 1.5},
+  year         = {2025},
+  url          = {https://documentation.espressif.com/esp32-c6_datasheet_en.pdf}
+}
+@misc{espidfchipcomp,
+  author       = {{Espressif Systems}},
+  title        = {{ESP-IDF} Programming Guide: Chip Series Comparison},
+  howpublished = {ESP-IDF v5.0},
+  year         = {2023},
+  url          = {https://docs.espressif.com/projects/esp-idf/en/v5.0.3/esp32/hw-reference/chip-series-comparison.html}
+}
+@misc{espsecmatrix,
+  author       = {{Espressif Systems}},
+  title        = {{ESP} Product Security: Security Features},
+  howpublished = {Online documentation},
+  year         = {2026},
+  url          = {https://docs.espressif.com/projects/esp-product-security/en/latest/security-features.html},
+  note         = {Accessed Dec. 3, 2026}
+}
+@misc{espidfrandom,
+  author       = {{Espressif Systems}},
+  title        = {{ESP-IDF} Programming Guide: Random Number Generation},
+  howpublished = {Online documentation},
+  year         = {2026},
+  url          = {https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/random.html},
+  note         = {Accessed Dec. 3, 2026}
+}
+@misc{espidfsecurity,
+  author       = {{Espressif Systems}},
+  title        = {{ESP-IDF} Programming Guide: Security Overview},
+  howpublished = {Online documentation (ESP-IDF v5.5)},
+  year         = {2025},
+  url          = {https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32c5/security/security.html}
+}
+@misc{espidfsize,
+  author       = {{Espressif Systems}},
+  title        = {{ESP-IDF} Programming Guide: Minimizing Binary Size},
+  howpublished = {ESP-IDF v5.1.6},
+  year         = {2025},
+  url          = {https://docs.espressif.com/projects/esp-idf/en/v5.1.6/esp32s3/api-guides/performance/size.html}
+}
+@misc{filippov2023esp32core,
+  author       = {Filippov, Max},
+  title        = {[{PATCH}] xtensa: import {ESP32} core variant},
+  howpublished = {Linux kernel mailing list},
+  year         = {2023},
+  month        = sep,
+  url          = {https://lkml.iu.edu/hypermail/linux/kernel/2309.1/07079.html}
+}
+@misc{sonawane2026esppqc,
+  author       = {Sonawane, Pranav},
+  title        = {Post-Quantum Cryptography on {ESP32}},
+  howpublished = {Espressif Developer Portal blog},
+  year         = {2026},
+  month        = oct,
+  url          = {https://developer.espressif.com/blog/2026/10/esp32-post-quantum-cryptography/}
+}
+@article{karcz2026esp32c6,
+  author  = {Karcz, Daniel Patryk and Niemiec, Marcin and Kourtis, Michail Alexandros and K{\"o}ppl, Tobias},
+  title   = {Exploring Hardware Implementation Feasibility of Post-Quantum Cryptography in Embedded Systems: Evaluation of {NIST}-Standardized {ML-KEM}, {ML-DSA} and {SLH-DSA} on {ESP32-C6}},
+  journal = {PLOS ONE},
+  year    = {2026},
+  doi     = {10.1371/journal.pone.0355179}
+}
+@misc{gillot2026tls,
+  author       = {Gillot, Olivier and Buchanan, William J. and Turino, Callum},
+  title        = {Testing {TLS} 1.3 {PQC} on Constrained Devices and Microcontrollers},
+  howpublished = {arXiv:2610.27766},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2610.27766}
+}
+@misc{nabasirye2026xtensa,
+  author       = {Nabasirye, Gertrude and Mihajloska Trpcheska, Hristina and Yetkin, E. Fatih},
+  title        = {A Security-Aware {PQC} Benchmarking Framework on Dual-Core {Xtensa} Silicon},
+  howpublished = {Cryptology ePrint Archive, Paper 2026/2384},
+  year         = {2026},
+  url          = {https://eprint.iacr.org/2026/2384}
+}
+@misc{limitedresults2019,
+  author       = {{LimitedResults}},
+  title        = {Fatal Fury on {ESP32}: Time to Release Hardware Exploits},
+  howpublished = {Black Hat Europe},
+  year         = {2019},
+  month        = dec,
+  url          = {https://i.blackhat.com/eu-19/Thursday/eu-19-LimitedResults-Fatal-Fury-On-ESP32-Time-To-Release-Hardware-Exploits.pdf}
+}
+@misc{abdellatif2023unlimited,
+  author       = {Abdellatif, Karim M. and H{\'e}riveaux, Olivier and Thillard, Adrian},
+  title        = {Unlimited Results: Breaking Firmware Encryption of {ESP32-V3}},
+  howpublished = {Cryptology ePrint Archive, Paper 2023/090 (presented at Black Hat USA 2022)},
+  year         = {2023},
+  url          = {https://eprint.iacr.org/2023/090}
+}
+@inproceedings{delvaux2024esp32,
+  author    = {Delvaux, Jeroen and Mune, Cristofaro and Romero, Mario and Timmers, Niek},
+  title     = {Breaking {Espressif's} {ESP32} {V3}: Program Counter Control with Computed Values using Fault Injection},
+  booktitle = {Proc. 18th USENIX WOOT Conference on Offensive Technologies},
+  year      = {2024},
+  url       = {https://www.usenix.org/conference/woot24/presentation/delvaux}
+}
+@misc{espar2020001,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory concerning Fault Injection and {ESP32} Flash Encryption \& Secure Boot {V1}},
+  howpublished = {Advisory AR2020-001},
+  year         = {2020},
+  month        = jul
+}
+@misc{espar2022003,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory Concerning Breaking the Hardware {AES} Core and Firmware Encryption of {ESP32} Chip Revision v3.0},
+  howpublished = {Advisory AR2022-003, V2.0},
+  year         = {2022},
+  month        = nov
+}
+@misc{espar2023005,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory Concerning Bypassing Secure Boot and Flash Encryption Using {EMFI}},
+  howpublished = {Advisory AR2023-005},
+  year         = {2023},
+  month        = jul
+}
+@misc{espar2023007,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory Concerning Bypassing Secure Boot and Flash Encryption using {CPA} and {FI} attack on {ESP32-C3} and {ESP32-C6}},
+  howpublished = {Advisory AR2023-007},
+  year         = {2024},
+  month        = jan
+}
+@misc{espar2024007,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory Concerning Timing Attacks on {ECDSA} Peripheral in {ESP32-H2}},
+  howpublished = {Advisory AR2024-007},
+  year         = {2024},
+  month        = nov
+}
+@misc{espar2026001,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory Concerning Bypassing Pseudo-Round Mechanism of {XTS-AES} Using {CPA} Attack on {ESP32-C5}},
+  howpublished = {Advisory AR2026-001},
+  year         = {2026},
+  month        = apr
+}
+@misc{espar2026005,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisory Concerning {AES} Key Recovery Using Voltage Fault Injection on {ESP32-S3}},
+  howpublished = {Advisory AR2026-005},
+  year         = {2026},
+  month        = jun
+}
+@misc{espadvisories,
+  author       = {{Espressif Systems}},
+  title        = {Security Advisories},
+  howpublished = {Espressif support documents},
+  year         = {2026},
+  url          = {https://www.espressif.com/en/support/documents/advisories},
+  note         = {Accessed Dec. 3, 2026}
+}
+@misc{hackaday2024flash,
+  author       = {Hackaday},
+  title        = {Breaking the Flash Encryption Feature of {Espressif's} Microcontrollers},
+  howpublished = {Hackaday},
+  year         = {2024},
+  month        = jan,
+  url          = {https://hackaday.com/2024/01/15/breaking-the-flash-encryption-feature-of-espressifs-microcontrollers}
+}
+
+% ======================= Radio-coupled leakage =============================
+@inproceedings{camurati2018screaming,
+  author    = {Camurati, Giovanni and Poeplau, Sebastian and Muench, Marius and Hayes, Tom and Francillon, Aur{\'e}lien},
+  title     = {Screaming Channels: When Electromagnetic Side Channels Meet Radio Transceivers},
+  booktitle = {Proc. ACM SIGSAC Conference on Computer and Communications Security (CCS)},
+  pages     = {163--177},
+  year      = {2018},
+  doi       = {10.1145/3243734.3243802}
+}
+@article{camurati2020understanding,
+  author  = {Camurati, Giovanni and Francillon, Aur{\'e}lien and Standaert, Fran{\c{c}}ois-Xavier},
+  title   = {Understanding Screaming Channels: From a Detailed Analysis to Improved Attacks},
+  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  volume  = {2020},
+  number  = {3},
+  pages   = {358--401},
+  year    = {2020},
+  doi     = {10.13154/tches.v2020.i3.358-401}
+}
+@misc{danieli2023revealing,
+  author       = {Danieli, Erez and Goldzweig, Menachem and Avital, Moshe and Levi, Itamar},
+  title        = {Revealing the Secrets of Radio-Enabled Embedded Systems: On Extraction of Raw Information from any On-Board Signal through {RF}},
+  howpublished = {Cryptology ePrint Archive, Paper 2023/579},
+  year         = {2023},
+  url          = {https://eprint.iacr.org/2023/579}
+}
+@misc{wang2026screaming,
+  author       = {Wang, Huanyu and Cao, Pei and Zhang, Chi},
+  title        = {Screaming Channel: Recent Advances in Far Field {EM} Side-Channel Attacks based on Radio Coupling},
+  howpublished = {Cryptology ePrint Archive, Paper 2026/2257},
+  year         = {2026},
+  url          = {https://eprint.iacr.org/2026/2257}
+}
+
+% ======================= Added during fact-checking ========================
+@article{lucaciu2026,
+  author  = {Lucaciu, Daiana-Larisa and Popescu, Daniela Elena},
+  title   = {Cross-Platform Performance and Security Evaluation of Post-Quantum Cryptographic Algorithms on Resource-Constrained Devices},
+  journal = {Applied Sciences},
+  volume  = {16},
+  number  = {12},
+  pages   = {5781},
+  year    = {2026},
+  doi     = {10.3390/app16125781}
+}
+@misc{espclang,
+  author       = {{Espressif Systems}},
+  title        = {{Espressif-IDE}: Clang Toolchain Configuration},
+  howpublished = {Online documentation},
+  year         = {2025},
+  url          = {https://docs.espressif.com/projects/espressif-ide/en/latest/additionalfeatures/clangtoolchain.html},
+  note         = {Describes the Clang toolchain as experimental}
+}
+@misc{nuttxc6,
+  author       = {{Apache NuttX Project}},
+  title        = {Espressif {ESP32-C6}: Toolchain},
+  howpublished = {NuttX documentation, release 12.5.1},
+  year         = {2024},
+  url          = {https://nuttx.apache.org/docs/12.5.1/platforms/risc-v/esp32c6/index.html}
+}
+@misc{esp32c3trm,
+  author       = {{Espressif Systems}},
+  title        = {{ESP32-C3} Technical Reference Manual},
+  howpublished = {Chapter 1, ESP-RISC-V CPU},
+  year         = {2023},
+  url          = {https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf}
+}
+@misc{espidfc6about,
+  author       = {{Espressif Systems}},
+  title        = {{ESP-IDF} Programming Guide for {ESP32-C6}: About},
+  howpublished = {ESP-IDF v5.1.6},
+  year         = {2025},
+  url          = {https://docs.espressif.com/projects/esp-idf/en/v5.1.6/esp32c6/about.html}
+}
+@misc{espctng,
+  author       = {{Espressif Systems}},
+  title        = {crosstool-{NG} release esp-14.2.0\_20241119 (xtensa-esp-elf, riscv32-esp-elf)},
+  howpublished = {GitHub release},
+  year         = {2024},
+  url          = {https://github.com/espressif/crosstool-NG/releases/tag/esp-14.2.0_20241119}
+}
+@misc{genet2018practical,
+  author       = {Gen{\^e}t, Aymeric and Kannwischer, Matthias J. and Pelletier, Herv{\'e} and McLauchlan, Andrew},
+  title        = {Practical Fault Injection Attacks on {SPHINCS}},
+  howpublished = {Cryptology ePrint Archive, Paper 2018/674},
+  year         = {2018},
+  url          = {https://eprint.iacr.org/2018/674}
+}

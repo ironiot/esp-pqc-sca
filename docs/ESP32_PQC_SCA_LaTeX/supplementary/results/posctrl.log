@@ -1,0 +1,3 @@
+gcc-13.2 -O0 {'ss_ok': True, 'dec_cf_const': False, 'dec_mem_const': True, 'dec_divergence': 'pqcrystals_kyber768_ref_poly_frommsg (block #39199)', 'enc_cf_const': False, 'enc_divergence': 'pqcrystals_kyber768_ref_poly_frommsg (block #6395)'}
+gcc-13.2 -O2 {'ss_ok': True, 'dec_cf_const': True, 'dec_mem_const': True, 'dec_divergence': None, 'enc_cf_const': True, 'enc_divergence': None}
+clang-18.1 -O2 {'ss_ok': True, 'dec_cf_const': True, 'dec_mem_const': True, 'dec_divergence': None, 'enc_cf_const': True, 'enc_divergence': None}

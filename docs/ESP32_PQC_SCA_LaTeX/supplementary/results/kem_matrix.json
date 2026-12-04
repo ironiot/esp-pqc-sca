@@ -1,0 +1,432 @@
+{
+ "kyber-ref@4ecce06 (Jul 2023)": {
+  "gcc-13.2 -O0": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 7,
+   "const": true,
+   "blocks": 179869
+  },
+  "gcc-13.2 -Og": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 171417
+  },
+  "gcc-13.2 -O1": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 125298
+  },
+  "gcc-13.2 -O2": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 123327
+  },
+  "gcc-13.2 -O3": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 108941
+  },
+  "gcc-13.2 -Os": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 152908
+  },
+  "clang-18.1 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 302723
+  },
+  "clang-18.1 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 120765
+  },
+  "clang-18.1 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 104579
+  },
+  "clang-18.1 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 98962
+  },
+  "clang-18.1 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 120841
+  },
+  "clang-18.1 -Oz": {
+   "sec_dec": 1280,
+   "sec_enc": 1024,
+   "pub_dec": 7,
+   "const": true,
+   "blocks": 175610
+  }
+ },
+ "kyber-ref@b628ba7 (Dec 2023)": {
+  "gcc-13.2 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 8,
+   "const": true,
+   "blocks": 175982
+  },
+  "gcc-13.2 -Og": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 16,
+   "const": true,
+   "blocks": 172346
+  },
+  "gcc-13.2 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 16,
+   "const": true,
+   "blocks": 125808
+  },
+  "gcc-13.2 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 16,
+   "const": true,
+   "blocks": 123992
+  },
+  "gcc-13.2 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 16,
+   "const": true,
+   "blocks": 107231
+  },
+  "gcc-13.2 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 16,
+   "const": true,
+   "blocks": 153600
+  },
+  "clang-18.1 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 300853
+  },
+  "clang-18.1 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 123025
+  },
+  "clang-18.1 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 103841
+  },
+  "clang-18.1 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 98417
+  },
+  "clang-18.1 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 122949
+  },
+  "clang-18.1 -Oz": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 8,
+   "const": true,
+   "blocks": 176351
+  }
+ },
+ "kyber-ref@4768bd3 (Feb 2025)": {
+  "gcc-13.2 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 7,
+   "const": true,
+   "blocks": 176275
+  },
+  "gcc-13.2 -Og": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 172662
+  },
+  "gcc-13.2 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 126475
+  },
+  "gcc-13.2 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 124406
+  },
+  "gcc-13.2 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 109912
+  },
+  "gcc-13.2 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 154455
+  },
+  "clang-18.1 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 300944
+  },
+  "clang-18.1 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 122467
+  },
+  "clang-18.1 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 105282
+  },
+  "clang-18.1 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 100151
+  },
+  "clang-18.1 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 122226
+  },
+  "clang-18.1 -Oz": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 7,
+   "const": true,
+   "blocks": 176395
+  }
+ },
+ "kyber-ref@3edd5af (Aug 2026)": {
+  "gcc-13.2 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 7,
+   "const": true,
+   "blocks": 176275
+  },
+  "gcc-13.2 -Og": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 172662
+  },
+  "gcc-13.2 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 126475
+  },
+  "gcc-13.2 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 124406
+  },
+  "gcc-13.2 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 109912
+  },
+  "gcc-13.2 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 14,
+   "const": true,
+   "blocks": 154455
+  },
+  "clang-18.1 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 300944
+  },
+  "clang-18.1 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 122467
+  },
+  "clang-18.1 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 105282
+  },
+  "clang-18.1 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 100151
+  },
+  "clang-18.1 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 122226
+  },
+  "clang-18.1 -Oz": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 7,
+   "const": true,
+   "blocks": 176395
+  }
+ },
+ "mlkem-native@4455f8d": {
+  "gcc-13.2 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 38,
+   "const": true,
+   "blocks": 153578
+  },
+  "gcc-13.2 -Og": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 38,
+   "const": true,
+   "blocks": 91336
+  },
+  "gcc-13.2 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 4,
+   "const": true,
+   "blocks": 84467
+  },
+  "gcc-13.2 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 4,
+   "const": true,
+   "blocks": 78686
+  },
+  "gcc-13.2 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 69432
+  },
+  "gcc-13.2 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 4,
+   "const": true,
+   "blocks": 93304
+  },
+  "clang-18.1 -O0": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 335860
+  },
+  "clang-18.1 -O1": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 83051
+  },
+  "clang-18.1 -O2": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 76866
+  },
+  "clang-18.1 -O3": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 70883
+  },
+  "clang-18.1 -Os": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 0,
+   "const": true,
+   "blocks": 83727
+  },
+  "clang-18.1 -Oz": {
+   "sec_dec": 0,
+   "sec_enc": 0,
+   "pub_dec": 18,
+   "const": true,
+   "blocks": 88659
+  }
+ }
+}
